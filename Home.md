@@ -1,0 +1,7 @@
+# RPG Reputation List Content Management System
+
+## What is it?
+
+RPG Reputation List CMS is an application that manages content for [RPG Reputation List](/mikron-ia/rpg-reputation-list).
+
+It is a basic tool, intended to assist until an useful API is created. Afterwards, it will likely be rewritten or adapted to API's existence.
